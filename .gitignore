@@ -1,0 +1,5 @@
+.env
+*.mp3
+__pycache__/
+iris_memory.json
+coach_memory.json
